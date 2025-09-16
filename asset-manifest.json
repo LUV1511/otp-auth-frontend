@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/otp-auth-frontend/static/css/main.5d79d947.css",
+    "main.js": "/otp-auth-frontend/static/js/main.a26c2b84.js",
+    "static/js/453.6fb39659.chunk.js": "/otp-auth-frontend/static/js/453.6fb39659.chunk.js",
+    "index.html": "/otp-auth-frontend/index.html",
+    "main.5d79d947.css.map": "/otp-auth-frontend/static/css/main.5d79d947.css.map",
+    "main.a26c2b84.js.map": "/otp-auth-frontend/static/js/main.a26c2b84.js.map",
+    "453.6fb39659.chunk.js.map": "/otp-auth-frontend/static/js/453.6fb39659.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.5d79d947.css",
+    "static/js/main.a26c2b84.js"
+  ]
+}
